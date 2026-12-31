@@ -3,21 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NCBBFMVAUTO</title>
+<title>NCBBFMVAUTO — TikTok Upload Tool</title>
 <style>
-body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#222;line-height:1.6}
-h1{font-size:1.6em}
-a{color:#c0392b}
-nav a{margin-right:16px}
+:root{--bg:#0e0e12;--card:#17171d;--line:#26262e;--txt:#f1f1f3;--dim:#9a9aa5;--pink:#fe2c55;--cyan:#25f4ee;--green:#2ecc71}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--txt);max-width:560px;margin:0 auto;padding:20px 16px 40px;line-height:1.55}
+header{display:flex;align-items:center;gap:10px;padding:6px 2px 18px}
+.logo{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--cyan),var(--pink));display:flex;align-items:center;justify-content:center;font-weight:800;color:#0e0e12;font-size:17px}
+header h1{font-size:1.15em;letter-spacing:.3px}
+.badge{font-size:.68em;font-weight:700;padding:3px 9px;border-radius:99px;border:1px solid var(--cyan);color:var(--cyan);margin-left:auto;text-transform:uppercase;letter-spacing:.8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.card h2{font-size:.78em;text-transform:uppercase;letter-spacing:1.2px;color:var(--dim);margin-bottom:12px;font-weight:600}
+.acct{display:flex;align-items:center;gap:12px}
+.avatar{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#2a2a35,#3a3a48);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;color:var(--cyan);border:2px solid var(--pink)}
+.acct .name{font-weight:700;font-size:1.02em}
+.acct .handle{color:var(--dim);font-size:.86em}
+.pill{margin-left:auto;font-size:.72em;font-weight:700;color:var(--green);border:1px solid var(--green);padding:3px 10px;border-radius:99px;white-space:nowrap}
+.pill::before{content:"●";margin-right:5px;font-size:.8em}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{font-size:.74em;background:#20202a;border:1px solid var(--line);color:var(--cyan);padding:4px 10px;border-radius:8px;font-family:ui-monospace,monospace}
+.btn{display:block;width:100%;text-align:center;background:var(--pink);color:#fff;font-weight:700;font-size:.95em;padding:13px;border-radius:10px;text-decoration:none;margin-top:14px}
+.btn:active{opacity:.85}
+.file{display:flex;align-items:center;gap:12px;background:#20202a;border:1px solid var(--line);border-radius:10px;padding:11px 12px;margin-bottom:14px}
+.file .icon{font-size:1.4em}
+.file .fname{font-weight:600;font-size:.92em}
+.file .meta{color:var(--dim);font-size:.78em}
+.steps{list-style:none}
+.steps li{display:flex;gap:10px;padding:7px 0;font-size:.88em;align-items:baseline}
+.steps .tick{color:var(--green);font-weight:800}
+.steps .lbl{font-weight:600}
+.steps .det{color:var(--dim);font-size:.85em;font-family:ui-monospace,monospace;word-break:break-all}
+.note{margin-top:12px;font-size:.83em;color:var(--dim);border-top:1px solid var(--line);padding-top:12px}
+.note b{color:var(--txt)}
+.about p{font-size:.88em;color:#c9c9d2;margin-bottom:8px}
+.about a{color:var(--cyan)}
+footer{display:flex;gap:18px;justify-content:center;margin-top:22px;font-size:.85em}
+footer a{color:var(--dim);text-decoration:none}
 </style>
 </head>
 <body>
-<h1>NCBBFMVAUTO</h1>
-<p>A personal tool used by the creator of the YouTube channel <a href="https://www.youtube.com/@ncbbfmvaisongs">Name Cannot Be Blank FMV</a> to upload their own original edited videos to their own TikTok account.</p>
-<p>This app is for personal, single-account use only. It does not serve other users.</p>
-<nav>
-<a href="privacy.html">Privacy Policy</a>
-<a href="terms.html">Terms of Service</a>
-</nav>
+
+<header>
+  <div class="logo">N</div>
+  <h1>NCBBFMVAUTO</h1>
+  <span class="badge">Sandbox</span>
+</header>
+
+<section class="card">
+  <h2>Connected TikTok account</h2>
+  <div class="acct">
+    <div class="avatar">N</div>
+    <div>
+      <div class="name">ncbbfmv AI Songs</div>
+      <div class="handle">@ncbbfmv</div>
+    </div>
+    <span class="pill">Connected</span>
+  </div>
+  <div class="chips">
+    <span class="chip">user.info.basic</span>
+    <span class="chip">video.upload</span>
+  </div>
+  <a class="btn" href="https://www.tiktok.com/v2/auth/authorize/?client_key=sbaw97v8n47swf6nmm&scope=user.info.basic%2Cvideo.upload&response_type=code&redirect_uri=https%3A%2F%2Fomy1maxz-alt.github.io%2Ftiktok-app%2Ftiktok-callback%2F&state=ncbbsandbox2026">Connect with TikTok</a>
+</section>
+
+<section class="card">
+  <h2>Latest upload — draft delivery</h2>
+  <div class="file">
+    <span class="icon">🎬</span>
+    <div>
+      <div class="fname">KIM JIWON.mp4</div>
+      <div class="meta">13.5 MB · 0:22 · source: device</div>
+    </div>
+  </div>
+  <ul class="steps">
+    <li><span class="tick">✓</span><div><div class="lbl">Upload initialized <span style="color:var(--dim);font-weight:400">(Content Posting API)</span></div><div class="det">publish_id: v_inbox_file~v2.7725563237546248212</div></div></li>
+    <li><span class="tick">✓</span><div><div class="lbl">Video bytes uploaded</div><div class="det">HTTP 201 · 13,526,270 bytes</div></div></li>
+    <li><span class="tick">✓</span><div><div class="lbl">Processed by TikTok</div><div class="det">PROCESSING_UPLOAD → complete</div></div></li>
+    <li><span class="tick">✓</span><div><div class="lbl">Delivered to drafts</div><div class="det">SEND_TO_USER_INBOX</div></div></li>
+  </ul>
+  <div class="note">Open the <b>TikTok app → Inbox</b> to review the draft, add a caption, and publish manually. Nothing is posted publicly without manual confirmation.</div>
+</section>
+
+<section class="card about">
+  <h2>About this tool</h2>
+  <p>A personal, single-account tool used by the creator of the YouTube channel <a href="https://www.youtube.com/@ncbbfmvaisongs">Name Cannot Be Blank FMV</a> to upload their own original edited videos to their own TikTok account as drafts.</p>
+  <p>No other users, no sign-up, no public auto-posting. OAuth tokens stay on the owner's device.</p>
+</section>
+
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+</footer>
+
 </body>
 </html>
